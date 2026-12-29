@@ -1,4 +1,5 @@
-#include <stdlib.h>   /* abs */
+//RIM MESKINI et NKOUMA ALEX JUNIOR 
+#include <stdlib.h>   
 #include "board.h"
 
 /* The 4 diagonal directions at distance 1, then at distance 2 (jumps). */
@@ -157,7 +158,6 @@ bool board_apply_move(Board *b, int fr, int fc, int tr, int tc, bool capture)
 
 bool board_has_any_move(const Board *b, Player pl)
 {
-//NKOUMA ALEX JUNIOR et MESKINI RIM
     bool cap;
     for (int r = 0; r < BOARD_SIZE; r++) {
         for (int c = 0; c < BOARD_SIZE; c++) {
