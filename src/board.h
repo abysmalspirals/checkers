@@ -1,4 +1,4 @@
-//NKOUMA ALEX JUNIOR et MESKINI RIM
+//NKOUMA JUNIOR ALEXANDROS et MESKINI RIM
 #ifndef BOARD_H
 #define BOARD_H
 #include <stdbool.h>
