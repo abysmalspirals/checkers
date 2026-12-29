@@ -1,6 +1,6 @@
+//MESKINI RIM
 #ifndef SCORES_H
 #define SCORES_H
-//MESKINI RIM
 #include "game_config.h"
 
 #define SCORE_JOUEUR1    0
