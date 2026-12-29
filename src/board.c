@@ -1,4 +1,4 @@
-//RIM MESKINI et NKOUMA ALEX JUNIOR 
+//RIM MESKINI et NKOUMA JUNIOR ALEXANDROS 
 #include <stdlib.h>   
 #include "board.h"
 
