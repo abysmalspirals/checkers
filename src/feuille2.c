@@ -1,4 +1,4 @@
-//NKOUMA ALEX JUNIOR et AMINE MOHAMED MARDAOUI
+//NNKOUMA JUNIOR ALEXANDROS et AMINE MOHAMED MARDAOUI
 //MAGRI ALA jai fai la partie du deuxieme menu ou on trouve les regles du jeux en bref, et lorsquon quitte on fait un retour a feuille1
 //les parties de ui sont faites par MESKINI RIM et MAGRI ALA
 //les parties de lhistorique sont faites par MESKINI RIM et AYMAN TIYAR
