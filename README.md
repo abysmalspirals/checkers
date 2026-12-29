@@ -87,6 +87,6 @@ With VS Code, open the `checkers` folder (not `src`), choose
 
 - MAGRI Ala
 - MESKINI Rim
-- NKOUMA Alex Junior
+- NKOUMA Junior Alexandros
 - TIYAR Ayman
 - MARDAOUI Mohamed Amine
