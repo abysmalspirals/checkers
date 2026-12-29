@@ -1,6 +1,6 @@
 /* ALA MAGRI. j ai pris ce code de neige du site https://examples.libsdl.org/SDL3/renderer/04-points/
 je lai modifie pour quil marche avec mes autres codes
-et utilise l AI pour voir pourquoi il ne focntion pas bien avec mon compilateur
+et utilise l AI pour voir pourquoi il ne fonctionne pas bien avec mon compilateur
 prompt envoyee au kernel : based on the code i sent to you and the compilor that already exists on this laptop, 
 help me find the problem and fix it so that it excecutes. the libraries already work on other files but not on this one */ 
 #define SDL_MAIN_USE_CALLBACKS 1 //run
